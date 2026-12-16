@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4f8ff">
-<title>HCI 研究周报 · 2026 年第 51 周 · 近 60 天</title>
-<meta name="description" content="从 Nature、Science、Cell 与 PNAS 的 1,096 篇研究中，梳理 6 篇精选论文、研究问题与原型构想。">
+<title>HCI Weekly · 2026-W51 · 闻到气味后想起往事，算走神吗？</title>
+<meta name="description" content="把回忆内容、任务相关性与思绪流动分开测量。第 51 周精选 8 篇，含 3 篇历年研究与 2 篇意外发现。">
 <link rel="icon" href="./mark.svg" type="image/svg+xml">
 <link rel="preload" href="./cover.png" as="image">
 <link rel="stylesheet" href="./style.css">
-<script src="./issue.js" defer></script>
-<script src="./reader.js" defer></script>
+<script src="./issue-w51.js" defer></script>
+<script src="./read-w51.js" defer></script>
 <link rel="canonical" href="https://samuel-chao.github.io/hci-weekly/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="HCI Weekly">
-<meta property="og:title" content="HCI 研究周报 · 2026 年第 51 周 · 近 60 天">
-<meta property="og:description" content="从 Nature、Science、Cell 与 PNAS 的 1,096 篇研究中，梳理 6 篇精选论文、研究问题与原型构想。">
+<meta property="og:title" content="HCI Weekly · 2026-W51 · 闻到气味后想起往事，算走神吗？">
+<meta property="og:description" content="把回忆内容、任务相关性与思绪流动分开测量。第 51 周精选 8 篇，含 3 篇历年研究与 2 篇意外发现。">
 <meta property="og:url" content="https://samuel-chao.github.io/hci-weekly/">
 <meta property="og:image" content="https://samuel-chao.github.io/hci-weekly/cover.png">
 <meta property="og:image:alt" content="由蓝色点阵构成的人脸侧影">
 <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body data-edition="focus">
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m-4.5 4.5L12 3l4.5 4.5M6 10H5a1.5 1.5 0 0 0-1.5 1.5v8A1.5 1.5 0 0 0 5 21h14a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 19 10h-1"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></symbol>
@@ -58,20 +58,20 @@
 <section id="overview" aria-labelledby="pagetitle">
 <div class="cover"><img src="./cover.png" alt="" width="1774" height="887" fetchpriority="high"></div>
 <div class="wrap lead">
-<div class="edition"><span>2026 · 第 51 周</span><i></i><time datetime="2026-10-16">10.16 – 12.14 · 近 60 天</time></div>
+<div class="edition"><span>2026 · 第 51 周</span><i></i><time datetime="2026-12-17">12 月 17 日更新 · 气味与注意</time></div>
 <h1 id="pagetitle">HCI 研究周报</h1>
-<p class="dek">从 <b>Nature</b>、<b>Science</b>、<b>Cell</b> 与 <b>PNAS</b> 中发掘人机交互研究新方向</p>
+<p class="dek"><b>本周问题</b>　闻到气味后想起往事，算走神吗？</p>
 <dl class="stats">
-<div><dt>扫描论文</dt><dd>1,096</dd></div>
-<div><dt>候选论文</dt><dd>79</dd></div>
-<div><dt>本周精选</dt><dd>6</dd></div>
-<div><dt>值得留意</dt><dd>5</dd></div>
+<div><dt>近期论文</dt><dd>1,088</dd></div>
+<div><dt>合并候选</dt><dd>80</dd></div>
+<div><dt>本周精选</dt><dd>8</dd></div>
+<div><dt>值得留意</dt><dd>4</dd></div>
 </dl>
 </div>
 </section>
 <section id="selection" class="wrap section" aria-labelledby="selected-title">
 <div class="sectionrow">
-<h2 id="selected-title">精选论文 <span class="count" id="paper-count">6</span></h2>
+<h2 id="selected-title">常规精选 <span class="count" id="paper-count">6</span></h2>
 <div class="filters">
 <label class="selectbox"><select id="journal" aria-label="按期刊筛选精选论文"><option value="all">全部期刊</option><option>PNAS</option><option>Nature</option></select><svg><use href="#i-chevron"/></svg></label>
 <label class="selectbox sort"><svg class="sorti"><use href="#i-sort"/></svg><select id="sort" aria-label="论文排序"><option value="score">评分优先</option><option value="date">最新发表</option><option value="fit">契合优先</option></select><svg><use href="#i-chevron"/></svg></label>
@@ -84,29 +84,29 @@
 <div class="grid" id="papers"></div>
 <noscript>请启用 JavaScript 查看论文详情，或使用页首的下载周报链接。</noscript>
 <div class="insight">
-<div><h3>本周观察</h3><a class="editionlink" href="./archive-7d.html">查看 7 天版 <b aria-hidden="true">→</b></a></div><div><p>嗅觉脑电反应随呼吸相位变化，眨眼概率在转头时达到峰值，这提示我们可以依据身体动作选择释香或推送通知的时机。</p>
-<p>音乐研究还发现，不同人听同类歌曲时想起的往事有相似之处。将个人气味与音乐配对能否唤起更具体的回忆，值得单独验证。</p></div>
-</div>
+<div><h3>本周实验建议</h3><a class="editionlink" href="./archive-60d.html">同周 60 天版 →</a></div>
+<div><p>单凭回忆出现还无法判断。把回忆内容、任务相关性和思绪是否自由流动分开问，再对照行为表现。</p><p>先把三项体验分开记录，再用快慢节拍和不同释香间隔检验结果是否稳定。这个组合是本期实验构想，入选论文没有直接验证它。</p></div></div>
 </section>
+<section class="section wrap" aria-labelledby="extra-title" id="extra">
+<h2 id="extra-title">意外发现 <span class="count">2</span></h2>
+<p class="smallnote">以下两篇计入本周精选。单独评估新颖性和可转化性，满分 10 分。问题由本刊提出，尚待验证。</p>
+<div id="extras"></div></section>
 <section id="watch" class="section wrap" aria-labelledby="watch-title">
-<h2 id="watch-title">值得留意 <span class="count">5</span></h2><div id="watchlist"></div>
+<h2 id="watch-title">值得留意 <span class="count">4</span></h2><div id="watchlist"></div>
 </section>
 <section id="method" class="section wrap" aria-labelledby="method-title">
 <h2 id="method-title">筛选方法</h2>
 <div class="methodcols">
-<div><h3>扫描范围</h3>
-<p>按 ISSN 检索 2026 年 10 月 16 日至 12 月 14 日首次在线发表的研究论文，依据 DOI 去重，排除新闻、综述、社论、观点、勘误和撤稿等。</p>
-<div class="chart" aria-hidden="true"><i style="flex-grow:689"></i><i style="flex-grow:215"></i><i style="flex-grow:130"></i><i style="flex-grow:62"></i></div>
-<ul class="key"><li>PNAS <b>689</b></li><li>Nature <b>215</b></li><li>Science <b>130</b></li><li>Cell <b>62</b></li></ul>
-<p>已剔除七天版展示的 11 篇，从其余 1,085 篇中选出 79 篇候选。</p><p>按 ISSN 分页检索 Crossref，用 PubMed 补核首次在线日期和摘要。另有 31 条 Cell 记录在线日期未知，3 条 Science 记录的 DOI 未能解析，均未计入。</p></div>
-<div><h3>如何评分</h3><p>只根据标题与摘要判断，所列论文均有摘要。每项 1–5 分，共 15 分，衡量 HCI 选题潜力。</p>
-<dl class="rubric"><dt>新颖性</dt><dd>能为 HCI 带来哪些新问题或机制？</dd>
+<div><h3>近期研究</h3><p>近期扫描覆盖 2026 年 10 月 18 日至 12 月 16 日的 60 个完整自然日。四刊按 ISSN 查询 Crossref，以 PubMed 补核在线日期和摘要。合计 1,088 篇原创研究，沿用已读 1,069 篇，新增 19 篇逐条审阅，无摘要补齐。31 条 Cell 记录缺可核的在线日期，3 条 Science DOI 未解析，均未计入。</p>
+<div class="chart" aria-hidden="true"><i style="flex-grow:681"></i><i style="flex-grow:215"></i><i style="flex-grow:130"></i><i style="flex-grow:62"></i></div>
+<ul class="key"><li>PNAS <b>681</b></li><li>Nature <b>215</b></li><li>Science <b>130</b></li><li>Cell <b>62</b></li></ul>
+<h3>历年与补检</h3><p>历年检索分四组查走神与自发思维、嗅觉与记忆、非自主回忆、思维探针和注意失误。共命中 41 次，去重后 32 条，剔除 5 条来信或评论及 1 篇已推荐论文，余 26 篇参与筛选。尚无方向有满 6 周未检索的记录，冷门补检本次未触发。</p></div><div><h3>筛选与评分</h3><p>排除历次已展示的 22 个 DOI 后，近期留存候选 66 篇、新增 3 篇、历年候选 11 篇，合并去重后 80 篇。精选 8 篇，含历史深挖 3 篇、近期常规 3 篇、意外发现 2 篇。另列 4 篇值得留意。</p><p>仅据标题与摘要判断，入选及留意论文均有摘要，DOI 已核验。研究草图为待验证的 HCI 设想。资源和相关工作仅作延伸阅读，设备是否可用仍需按实验参数实测。</p><p>常规精选的三项评分各 1–5 分，合计 15 分。</p><dl class="rubric"><dt>新颖性</dt><dd>对当前研究能带来多少新启发？</dd>
 <dt>可转化性</dt><dd>博士生能否在 6–12 个月内开展研究或制作原型？</dd>
 <dt>契合度</dt><dd>与注意、记忆、生理信号、具身交互或创造力等主题有多相关？</dd></dl></div>
 </div>
 </section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#overview"><img src="./mark.svg" alt="" width="30" height="30">HCI Weekly</a><a class="editionlink" href="./archive-7d.html">查看 7 天版 <b aria-hidden="true">→</b></a></div></footer>
+<footer><div class="wrap"><a class="brand" href="#overview"><img src="./mark.svg" alt="" width="30" height="30">HCI Weekly</a><a class="editionlink" href="./archive-7d.html">同周 7 天版 <b aria-hidden="true">→</b></a></div></footer>
 <dialog id="detail" aria-labelledby="dialog-title"><div class="dialogtop"><span id="dialog-kind"></span><button aria-label="关闭" autofocus id="close"><svg><use href="#i-close"/></svg></button></div><div id="dialog-body"></div></dialog>
 <div role="status" class="toast" id="toast"></div>
 </body></html>
