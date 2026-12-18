@@ -19,7 +19,7 @@ function announce(txt){
  clearTimeout(timer);timer=setTimeout(()=>t.classList.remove('show'),2200)
 }
 function updateShelf(){
- const n=collection().length,ct=$('#savedcount');
+ const n=saved.size,ct=$('#savedcount');
  ct.hidden=n===0;ct.textContent=n;
  $('#shelf').setAttribute('aria-label','我的收藏，'+n+' 篇');
  all('.mark').forEach(b=>{
@@ -45,7 +45,7 @@ function render(){
  else subset.sort((a,b)=>total(b)-total(a));
  $('#paper-count').textContent=subset.length;
  grid.innerHTML=subset.map(p=>`
- <article class="paper">
+ <article class="paper" id="paper-${p.doi}">
  <div class="art"><img src="./${p.art}.svg" alt="" width="800" height="380"></div>
  <div class="info">
  <div class="meta">${journal(p)}<span class="when"><time datetime="${p.date}">${p.origin?p.date:date(p)+" 发布"}</time></span>${rank(p)}</div>
@@ -55,7 +55,7 @@ function render(){
  </div>${bookmark(p)}</article>`).join('');
 }
 function watchRow(p){
- return `<article class="watchrow">${journal(p)}<div><h3 lang="en"><a href="https://doi.org/${p.doi}" target="_blank" rel="noopener noreferrer">${p.title}</a></h3>
+ return `<article class="watchrow" id="paper-${p.doi}">${journal(p)}<div><h3 lang="en"><a href="https://doi.org/${p.doi}" target="_blank" rel="noopener noreferrer">${p.title}</a></h3>
  <p>${p.note}</p>${source(p)}${p.scores?'<p class="smallnote">'+p.date+' · 新颖性 '+p.scores[0]+' / 5 · 可转化性 '+p.scores[1]+' / 5 · 合计 '+total(p)+' / 10</p>':p.tag?'<span class="smallnote"> · '+p.date+'</span>':''}</div>${bookmark(p)}</article>`;
 }
 function showDialog(kind,label,html){
@@ -97,7 +97,7 @@ all('[data-mode]').forEach(b=>b.onclick=()=>{
  grid.classList.toggle('list',b.dataset.mode==='list');
  all('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',b===x))
 });
-$('#shelf').onclick=openShelf;
+$('#shelf').onclick=()=>location.assign('./library.html?saved=1');
 $('#close').onclick=()=>dialog.close();
 dialog.addEventListener('click',e=>{
  if(e.target!==dialog)return;
@@ -124,6 +124,21 @@ window.addEventListener('pageshow',e=>{
 if($('#extras'))$('#extras').innerHTML=focusEdition.extras.map(watchRow).join('');
 $('#watchlist').innerHTML=watch.map(watchRow).join('');
 render();updateShelf();highlight();
+
+// Links from the cross-issue library identify papers by DOI in both trial editions.
+function visitTrialPaper(){
+ const key=location.hash.slice(1);
+ if(!key.startsWith('paper-'))return;
+ const p=papers.find(x=>'paper-'+x.doi===key);
+ if(p&&!document.getElementById(key)){$('#journal').value='all';render()}
+ const row=document.getElementById(key);
+ if(!row)return;
+ row.scrollIntoView({block:'center'});
+ if(p)showPaper(p.art);
+ else row.querySelector('a').focus({preventScroll:true});
+}
+window.addEventListener('hashchange',visitTrialPaper);
+visitTrialPaper();
 
 $('#share').addEventListener('click',async()=>{
  const link=$('link[rel="canonical"]').href;

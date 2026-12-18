@@ -1,0 +1,437 @@
+{
+  "issue": "2026-W51",
+  "week_label": "2026 · 第 51 周",
+  "updated": "2026-12-17",
+  "updated_label": "12 月 17 日更新",
+  "theme": "气味与注意",
+  "question": "闻到气味后想起往事，算走神吗？",
+  "answer": "不一定。回忆也可能与当前任务有关。",
+  "prompts": [
+    "刚才，你有没有想起一件自己经历过的具体事情？",
+    "刚才想的内容和手头的任务有多相关？",
+    "刚才，你的思绪在多大程度上自由流动？"
+  ],
+  "followup": "如果想起了具体的事，再追问「你是有意去回想这件事的吗？」",
+  "compact_cover": "citrus-small.svg",
+  "experiment": "分别问有没有想起具体往事、所想与任务有多相关、思绪是否自由流动，再对照行为表现。用快慢节拍和不同释香间隔检验结果是否稳定。",
+  "experiment_note": "这是本期的实验构想，入选论文没有直接验证它。",
+  "deep_dives": [
+    {
+      "role": "拆分提问",
+      "claim": "把「想起往事」和「偏离任务」分开问。",
+      "name": "走神与思绪流动",
+      "title": "Distinct electrophysiological signatures of task-unrelated and dynamic thoughts",
+      "j": "PNAS",
+      "date": "2021-01-18",
+      "doi": "10.1073/pnas.2011796118",
+      "pmid": "33468671",
+      "art": "probe",
+      "find": "注意任务中，思绪与任务相关时，顶叶 P3 更大。思绪自由流动时，额区 α 功率更高。研究未测试气味或自传体回忆。",
+      "decision": "随机探针依次问是否想起具体往事、当时所想与任务有多相关、思绪有多自由。若想起往事，再问是否主动搜索了记忆。",
+      "parts": "注意任务中穿插思维探针，分别询问任务相关性、自由流动及两类思维约束。记录 P3、α 功率及其变异。",
+      "evidence": "人类 EEG 研究。具体刺激、样本量、效应量与重复验证情况，摘要未提供。",
+      "rq": "Do personal odours elicit involuntary memories even when thoughts stay on task?",
+      "plan": "在持续注意任务中随机交替呈现与个人经历有关的气味、同样熟悉但无特定联想的气味和洁净空气，比较各条件下自发回忆与任务脱离的联合分布，并记录漏答率。",
+      "gear": "VR 气味装置配合按键即可试做行为版，须先核对触发时间和残留气味。复现脑电结果需另配 EEG。",
+      "topics": [
+        "走神与自发思维"
+      ],
+      "methods": [
+        "EEG",
+        "思维探针"
+      ],
+      "resources": [
+        {
+          "label": "EEG 数据集",
+          "url": "https://doi.org/10.6084/m9.figshare.c.5253255.v1"
+        },
+        {
+          "label": "分析脚本",
+          "url": "https://doi.org/10.6084/m9.figshare.13501689.v1"
+        },
+        {
+          "label": "数据使用说明",
+          "url": "https://crcns.org/data-sets/methods/eeg-1/about-eeg-1/"
+        }
+      ],
+      "resources_note": "独立的刺激材料未核实。",
+      "reading": [
+        {
+          "title": "Interpolated memory tests reduce mind wandering and improve learning of online lectures",
+          "j": "PNAS",
+          "date": "2013-04-01",
+          "doi": "10.1073/pnas.1221764110",
+          "note": "四刊内相近的交互研究。两项在线讲座实验中，穿插记忆测验有助于减少无关思绪。实验中要区分主动测验与询问当下体验。",
+          "pmid": "23576743"
+        },
+        {
+          "title": "Spontaneous default network activity reflects behavioral variability independent of mind-wandering",
+          "j": "PNAS",
+          "date": "2016-11-15",
+          "doi": "10.1073/pnas.1611743113",
+          "note": "解释边界。持续表现任务中，强烈的自报走神也可与稳定行为并存。仅凭按键节奏平稳，难以排除注意脱离。",
+          "pmid": "27856733"
+        }
+      ],
+      "origin": "历史深挖",
+      "tag": "走神与任务脱离",
+      "kind": "提问",
+      "scores": [
+        5,
+        5,
+        5
+      ],
+      "takeaway": "把「想起往事」与「离开任务」分开问。"
+    },
+    {
+      "role": "比较节拍",
+      "claim": "换个节拍，再看敲击误差和哪种自评有关。",
+      "name": "快慢节拍里的注意",
+      "title": "Distinct timescales dissociate spontaneous thought dimensions",
+      "j": "PNAS",
+      "date": "2025-09-17",
+      "doi": "10.1073/pnas.2427088122",
+      "pmid": "40961141",
+      "art": "tempo",
+      "find": "快节拍敲指时，敲击表现和脑电地形相似性与任务相关性有关。慢节拍下，两项指标与思绪朝向内在还是外界有关。",
+      "decision": "分别问「与任务有关吗」和「注意指向内心还是外界」。把节拍作为实验条件，避免把朝向内心直接记为走神。",
+      "parts": "快慢敲指任务、思维探针、敲击精度误差和 EEG 地形相似性。具体节拍参数，摘要未提供。",
+      "evidence": "两组独立人类数据，分别为 84 人和 35 人。效应量及外部重复验证情况，摘要未提供。",
+      "rq": "Does tapping tempo change which thought ratings track timing error after an odour cue?",
+      "plan": "平衡快慢敲击区块的顺序，交替给出气味和洁净空气，比较两种节拍下敲击误差与两项自评的关联。",
+      "gear": "按键、耳机与 VR 气味装置可做行为版，先校准音频与释香时延。",
+      "topics": [
+        "走神与自发思维",
+        "节律与时间"
+      ],
+      "methods": [
+        "EEG",
+        "思维探针"
+      ],
+      "origin": "历史深挖",
+      "tag": "自发思维",
+      "kind": "测量",
+      "scores": [
+        4,
+        5,
+        5
+      ],
+      "takeaway": "快慢两种节拍下，分别测任务相关性和思绪朝向。"
+    },
+    {
+      "role": "控制重复次数",
+      "claim": "平衡闻香次数，每次都问气味有多强。",
+      "name": "重复闻香的反应变化",
+      "title": "Single-neuron representations of odours in the human brain",
+      "j": "Nature",
+      "date": "2024-10-09",
+      "doi": "10.1038/s41586-024-08016-5",
+      "pmid": "39385026",
+      "art": "odor",
+      "find": "清醒参与者评定和辨认气味时，重复呈现同种气味后，相关神经元的放电反应减弱。摘要没有检验自传体回忆。",
+      "decision": "随机平衡气味顺序与重复次数，单独记录主观强度。后半程回忆减少时，先检查感知强度是否也在变化。",
+      "parts": "气味评分与辨认任务、重复呈现、主观效价、辨认表现和单神经元放电。具体气味清单，摘要未提供。",
+      "evidence": "人类单神经元记录。样本量、效应量与重复验证情况，摘要未提供。",
+      "rq": "Does spacing repeated odours change recall frequency and perceived intensity in VR?",
+      "plan": "用 VR 释香装置比较相同次数的短间隔与长间隔呈现，逐次记录气味强度、自发回忆率及漏答率。",
+      "gear": "现有装置可做行为预试，需先测清除时间和残留。行为结果不能直接说明单神经元变化。",
+      "topics": [
+        "嗅觉"
+      ],
+      "methods": [
+        "单神经元记录"
+      ],
+      "origin": "历史深挖",
+      "tag": "嗅觉适应",
+      "kind": "对照",
+      "scores": [
+        4,
+        5,
+        5
+      ],
+      "takeaway": "平衡同一气味的重复次数，记录每次闻到的强度。"
+    }
+  ],
+  "recent": [
+    {
+      "name": "探索的两个阶段",
+      "title": "Intrinsically motivated humans and agents in open-world exploration",
+      "j": "PNAS",
+      "date": "2026-11-04",
+      "doi": "10.1073/pnas.2612366123",
+      "pmid": "42981032",
+      "art": "explore",
+      "find": "在开放式游戏 Crafter 中，人和智能体的探索熵早期快速上升，随后趋稳。衡量行动能影响多少后续状态的指标仍持续上升。",
+      "decision": "分别报告首次发现新区域和后来能否稳定返回目标，再用主观评分检验操控体验。",
+      "parts": "开放世界自由探索，记录探索进度、熵、信息增益和行动对可达状态的影响。",
+      "evidence": "成人、8–12 岁儿童及智能体。样本量、效应量与重复验证情况，摘要未提供。计算指标不能代替主观控制感。",
+      "rq": "Do reliable scent cues help people discover new routes or revisit familiar ones in VR?",
+      "plan": "比较位置固定与位置打乱的气味路标，测量早期新区域覆盖率、后期返回目标的成功率以及主观控制感。",
+      "gear": "VR 场景与气味装置可做，需加入位置触发、轨迹记录和残留检查。",
+      "takeaway": "分别记录首次探索和再次找到目标的表现。",
+      "scores": [
+        4,
+        5,
+        3
+      ],
+      "topics": [
+        "探索与能动感"
+      ],
+      "methods": [
+        "计算建模"
+      ],
+      "origin": "近期研究",
+      "tag": "运动能动感",
+      "kind": "范式"
+    },
+    {
+      "name": "工作记忆的个体差异",
+      "title": "Unique neurochemical and electrophysiological correlates of visual working memory",
+      "j": "PNAS",
+      "date": "2026-12-02",
+      "doi": "10.1073/pnas.2622485123",
+      "pmid": "43123618",
+      "art": "capacity",
+      "find": "接近记忆容量时，右侧顶内沟的 GABA+ 浓度能解释仅靠 EEG 负慢波未能解释的部分工作记忆表现差异。",
+      "decision": "用短测估计容量，对比按个人容量调节与固定数量的界面提示。论文没有验证这种界面策略。",
+      "parts": "多项视觉工作记忆任务，比较临近容量时的行为、EEG 负慢波与 7 T 磁共振波谱指标。具体刺激，摘要未提供。",
+      "evidence": "预注册研究，84 名健康年轻人，包含多个任务。效应量和独立重复验证情况，摘要未提供。",
+      "rq": "Does personalising the number of visible cues reduce recall errors in a VR task?",
+      "plan": "用短时记忆任务校准容量，在 VR 中交替显示固定数量与个性化数量的导航提示，测回忆错误率和完成时间。",
+      "gear": "使用头显、控制器即可做行为预试。该设计不估计神经化学指标。",
+      "takeaway": "先估计每个人能记住多少，再设定界面负荷。",
+      "scores": [
+        4,
+        4,
+        4
+      ],
+      "topics": [
+        "工作记忆"
+      ],
+      "methods": [
+        "EEG",
+        "磁共振波谱"
+      ],
+      "origin": "近期研究",
+      "tag": "脑电 EEG",
+      "kind": "校准"
+    },
+    {
+      "name": "睡眠时长之外",
+      "title": "Device-measured sleep duration, regularity, and efficiency and cardiometabolic health: Findings from the ProPASS consortium",
+      "j": "PNAS",
+      "date": "2026-12-15",
+      "doi": "10.1073/pnas.2535644123",
+      "pmid": "43191616",
+      "art": "sleep",
+      "find": "在这项横断面分析中，睡眠较不规律、效率较低均与较高的心代谢风险评分相关。研究没有评估睡眠应用。",
+      "decision": "制作总时长匹配、入睡时间波动不同的模拟周历，考察用户能否看出作息差异。只评估信息理解。",
+      "parts": "大腿加速度计估计时长、规律性和效率，回归分析使用综合风险标准分。实验刺激不适用。",
+      "evidence": "5 国 6 队列共 14,085 人。睡眠不规律 β = 0.14（95% CI 0.11–0.18），低效率 β = 0.10（0.07–0.13）。独立重复验证情况，摘要未提供。",
+      "rq": "Can readers recognise irregular sleep schedules more accurately with a regularity overlay?",
+      "plan": "同一组模拟睡眠日历分别显示原始时段或额外标出规律性，比较识别不规律作息的正确率、耗时与信心。",
+      "gear": "普通浏览器即可完成，使用模拟数据，无需采集个人健康记录。",
+      "takeaway": "在总睡眠时长相同的日历里，测试读者能否发现不规律。",
+      "scores": [
+        3,
+        5,
+        3
+      ],
+      "topics": [
+        "睡眠"
+      ],
+      "methods": [
+        "可穿戴测量",
+        "大样本队列"
+      ],
+      "origin": "近期研究",
+      "tag": "睡眠与梦境",
+      "kind": "呈现"
+    }
+  ],
+  "surprises": [
+    {
+      "title": "Intuitive knowledge of object acoustics enables perceptual separation of physical variables from impact sounds",
+      "j": "PNAS",
+      "date": "2026-11-06",
+      "doi": "10.1073/pnas.2605876123",
+      "pmid": "42993574",
+      "scores": [
+        5,
+        5
+      ],
+      "name": "撞击声里的物理直觉",
+      "topics": [
+        "多感官与听觉"
+      ],
+      "methods": [
+        "心理物理",
+        "生成模型"
+      ],
+      "gist": "听者能根据碰撞声判断物体属性。两个物体同时变化时，若共振分布偏离真实物体，判断表现会下降。",
+      "why": "释香装置的声音可能提示通道切换。可以先在无味条件下检验这条线索。",
+      "question": "在气流相同、全程无味的假启动试次里，参与者能否仅凭阀门声猜中释香通道？",
+      "tag": "多感官整合",
+      "kind": "对照"
+    },
+    {
+      "title": "Extreme event precursor detection in dynamical systems using a recurrence-based deep learning framework",
+      "j": "PNAS",
+      "date": "2026-12-15",
+      "doi": "10.1073/pnas.2625506123",
+      "pmid": "43191622",
+      "scores": [
+        5,
+        3
+      ],
+      "name": "极端事件的前兆",
+      "topics": [
+        "持续注意"
+      ],
+      "methods": [
+        "时间序列建模"
+      ],
+      "gist": "研究者用递归矩阵和卷积网络，在多种物理系统的单变量时间序列中识别突发事件的前兆。",
+      "why": "可以检验按键间隔是否也包含可提前识别的模式。原研究没有测试人类漏答。",
+      "question": "在误报率相同的条件下，按键间隔中反复出现的模式，能否比平均反应时更早预警下一次漏答？",
+      "tag": "持续注意",
+      "kind": "预测"
+    }
+  ],
+  "watch": [
+    {
+      "title": "Real-time embodied inference in social interaction supports early word learning",
+      "j": "PNAS",
+      "date": "2026-12-07",
+      "doi": "10.1073/pnas.2625301123",
+      "pmid": "43148015",
+      "name": "先指再说的词汇学习",
+      "topics": [
+        "社会互动",
+        "注意"
+      ],
+      "methods": [
+        "眼动"
+      ],
+      "gist": "亲子共读时，先指向再命名有助于缩小所指对象的范围。孩子自己指向时，双方更容易对准同一对象。",
+      "try": "比较先指向再命名和同时提示的差异",
+      "tag": "多感官整合"
+    },
+    {
+      "title": "A causal account of the neural origins of mental fatigue",
+      "j": "PNAS",
+      "date": "2026-11-02",
+      "doi": "10.1073/pnas.2534136123",
+      "pmid": "42970691",
+      "name": "脑力疲劳从何而来",
+      "topics": [
+        "疲劳与动机"
+      ],
+      "methods": [
+        "脑刺激",
+        "磁共振波谱"
+      ],
+      "gist": "参与者在背外侧前额叶受刺激时任务表现更好，任务结束后继续投入脑力的意愿更低。",
+      "try": "任务结束后再测一次继续投入的意愿",
+      "tag": "情绪与动机"
+    },
+    {
+      "title": "Functional architecture of the human insula",
+      "j": "Nature",
+      "date": "2026-10-21",
+      "doi": "10.1038/s41586-026-11175-2",
+      "pmid": "42907497",
+      "name": "岛叶的四个分区",
+      "topics": [
+        "内感受"
+      ],
+      "methods": [
+        "颅内电生理"
+      ],
+      "gist": "研究者结合 87 名参与者的颅内刺激和记录，识别出岛叶四个功能区。其中前极区在检测突出信号与切换行动模式时激活。",
+      "try": "分开询问身体感觉、焦虑和注意切换",
+      "tag": "具身体验"
+    },
+    {
+      "title": "Group-based reputation dynamics generate tipping points and hysteresis in multiplayer indirect reciprocity",
+      "j": "PNAS",
+      "date": "2026-12-15",
+      "doi": "10.1073/pnas.2627183123",
+      "pmid": "43191608",
+      "name": "群体声誉的临界点",
+      "topics": [
+        "社会互动"
+      ],
+      "methods": [
+        "计算建模"
+      ],
+      "gist": "多人公共品博弈模型中，群体声誉呈现双稳态与滞后现象。不对称的评价错误可能阻碍合作恢复。",
+      "try": "追问错误差评撤销后合作何时恢复",
+      "tag": "社会行为"
+    }
+  ],
+  "method": {
+    "window": "2026 年 10 月 18 日至 12 月 16 日（60 个完整自然日）",
+    "recent_total": 1088,
+    "per_journal": {
+      "PNAS": 681,
+      "Nature": 215,
+      "Science": 130,
+      "Cell": 62
+    },
+    "past_hits": 41,
+    "past_dedup": 32,
+    "past_screened": 26,
+    "candidates": {
+      "recent": 66,
+      "new": 3,
+      "past": 11,
+      "merged": 80
+    },
+    "excluded_shown": 22,
+    "recent_text": "四刊按 ISSN 查询 Crossref，以 PubMed 补核在线日期和摘要。沿用已读 1,069 篇，新增 19 篇逐条审阅，无摘要补齐。31 条 Cell 记录缺可核的在线日期，3 条 Science DOI 未解析，均未计入。",
+    "past_text": "历年分四组检索走神与自发思维、嗅觉与记忆、非自主回忆、思维探针和注意失误。命中 41 次，去重后 32 条，剔除 5 条来信或评论及 1 篇已推荐论文，余 26 篇参与筛选。尚无方向满 6 周未检索，冷门补检本次未触发。",
+    "rubric": [
+      [
+        "新颖性",
+        "对当前研究能带来多少新启发？"
+      ],
+      [
+        "可转化性",
+        "博士生能否在 6–12 个月内开展研究或制作原型？"
+      ],
+      [
+        "契合度",
+        "与注意、记忆、生理信号、具身交互或创造力等主题有多相关？"
+      ]
+    ],
+    "notes": "仅据标题与摘要判断。入选及留意论文均有摘要，DOI 已核验。问题深挖与近期研究各按三项评分，意外发现仅评新颖性与可转化性。研究草图为待验证的 HCI 设想，设备能否使用仍需实测。资源和相关工作仅作延伸阅读。",
+    "recent_added": 19,
+    "recent_retained": 1069,
+    "recent_completed": 0
+  },
+  "archive": [
+    {
+      "label": "2026-W51 试行版 · 近 60 天",
+      "range": "10.16 – 12.14",
+      "href": "./archive-60d.html"
+    },
+    {
+      "label": "2026-W51 试行版 · 近 7 天",
+      "range": "12.08 – 12.14",
+      "href": "./archive-7d.html"
+    }
+  ],
+  "cover": "citrus.svg",
+  "cover_alt": "气味实验的三个问题涉及具体回忆、任务相关性和思绪流动。",
+  "emphasis": "算走神吗？",
+  "summary": "试着把回忆内容、任务相关性和思绪流动分开问。",
+  "md": {
+    "theme": "气味、回忆与走神",
+    "answer": "单凭回忆出现还无法判断。把回忆内容、任务相关性和思绪是否自由流动分开问，再对照行为表现。",
+    "overview": "同一段往事可能正好帮助参与者完成任务。若只问「刚才有没有想起往事」，就无法知道注意是否离开了任务。先把三项体验分开记录，再用快慢节拍和不同释香间隔检验结果是否稳定。这个组合是本期实验构想，入选论文没有直接验证它。",
+    "recent_text": "近期扫描覆盖 2026 年 10 月 18 日至 12 月 16 日的 60 个完整自然日。四刊按 ISSN 查询 Crossref，以 PubMed 补核在线日期和摘要。合计 1,088 篇原创研究，沿用已读 1,069 篇，新增 19 篇逐条审阅，无摘要补齐。31 条 Cell 记录缺可核的在线日期，3 条 Science DOI 未解析，均未计入。",
+    "past_text": "历年检索分四组查走神与自发思维、嗅觉与记忆、非自主回忆、思维探针和注意失误。共命中 41 次，去重后 32 条，剔除 5 条来信或评论及 1 篇已推荐论文，余 26 篇参与筛选。尚无方向有满 6 周未检索的记录，冷门补检本次未触发。",
+    "notes": "仅据标题与摘要判断，入选及留意论文均有摘要，DOI 已核验。研究草图为待验证的 HCI 设想。资源和相关工作仅作延伸阅读，设备是否可用仍需按实验参数实测。"
+  }
+}

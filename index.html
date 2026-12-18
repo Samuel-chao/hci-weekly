@@ -1,112 +1,195 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
+<html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f4f8ff">
-<title>HCI Weekly · 2026-W51 · 闻到气味后想起往事，算走神吗？</title>
-<meta name="description" content="把回忆内容、任务相关性与思绪流动分开测量。第 51 周精选 8 篇，含 3 篇历年研究与 2 篇意外发现。">
-<link rel="icon" href="./mark.svg" type="image/svg+xml">
-<link rel="preload" href="./cover.png" as="image">
-<link rel="stylesheet" href="./style.css">
-<script src="./issue-w51.js" defer></script>
-<script src="./read-w51.js" defer></script>
-<link rel="canonical" href="https://samuel-chao.github.io/hci-weekly/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
+<title>闻到气味后想起往事，算走神吗？｜2026-W51 · HCI Weekly</title>
+<meta name="description" content="本刊判断 · 不一定。回忆也可能与当前任务有关。试着把回忆内容、任务相关性和思绪流动分开问。">
+<link rel="canonical" href="https://samuel-chao.github.io/hci-weekly/2026-W51.html">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="闻到气味后想起往事，算走神吗？｜2026-W51 · HCI Weekly">
 <meta property="og:site_name" content="HCI Weekly">
-<meta property="og:title" content="HCI Weekly · 2026-W51 · 闻到气味后想起往事，算走神吗？">
-<meta property="og:description" content="把回忆内容、任务相关性与思绪流动分开测量。第 51 周精选 8 篇，含 3 篇历年研究与 2 篇意外发现。">
-<meta property="og:url" content="https://samuel-chao.github.io/hci-weekly/">
+<meta property="og:url" content="https://samuel-chao.github.io/hci-weekly/2026-W51.html">
+<meta property="og:description" content="本刊判断 · 不一定。回忆也可能与当前任务有关。试着把回忆内容、任务相关性和思绪流动分开问。">
 <meta property="og:image" content="https://samuel-chao.github.io/hci-weekly/cover.png">
-<meta property="og:image:alt" content="由蓝色点阵构成的人脸侧影">
+<meta property="og:image:alt" content="蓝色点阵人脸，HCI Weekly">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="weekly.css?v=8058b75741">
+<script src="weekly.js?v=749ab36539" defer></script>
 </head>
-<body data-edition="focus">
-<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m-4.5 4.5L12 3l4.5 4.5M6 10H5a1.5 1.5 0 0 0-1.5 1.5v8A1.5 1.5 0 0 0 5 21h14a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 19 10h-1"/></symbol>
-<symbol id="i-book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></symbol>
-<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
-<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-<symbol id="i-sort" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h6"/></symbol>
-<symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-5.5.5L6 12a4.24 4.24 0 1 0 6 6l2.5-2.5M9.5 8.5l2.5-2.5a4.24 4.24 0 0 1 6 6l-2.5 2.5" transform="translate(-2 -2) scale(1.167)"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
-<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></symbol>
-<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.1M3 12h.1M3 19h.1"/></symbol>
-<symbol id="i-date" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M8 3v4m8-4v4M4 10.5h16"/></symbol>
-</svg>
-<a class="skip" href="#selection">跳至精选论文</a>
-<header id="masthead">
-<div class="wrap bar">
-<a class="brand" href="#overview"><img src="./mark.svg" width="41" height="41" alt="">HCI Weekly</a>
-<nav id="mainnav" aria-label="周报目录">
-<a href="#overview" aria-current="location">本周概览</a>
-<a href="#selection">精选论文</a>
-<a href="#watch">值得留意</a>
-<a href="#method">筛选方法</a>
-</nav>
-<div class="actions">
-<button id="share" class="action" aria-label="复制周报分享链接" title="复制周报分享链接"><svg aria-hidden="true"><use href="#i-share"/></svg><span>分享</span></button>
-<button id="shelf" class="action" aria-label="我的收藏" title="我的收藏"><svg><use href="#i-book"/></svg><span>我的收藏</span><b id="savedcount" hidden></b></button>
-<a class="action download" href="./2026-W51.md" download="HCI-Weekly-2026-W51.md" aria-label="下载周报 Markdown 文件" title="下载 Markdown 周报"><svg><use href="#i-download"/></svg><span>下载周报</span></a>
-<button id="menu" aria-controls="mainnav" aria-expanded="false" aria-label="目录"><svg><use href="#i-menu"/></svg></button>
-</div>
-</div>
-</header>
-<main>
-<section id="overview" aria-labelledby="pagetitle">
-<div class="cover"><img src="./cover.png" alt="" width="1774" height="887" fetchpriority="high"></div>
-<div class="wrap lead">
-<div class="edition"><span>2026 · 第 51 周</span><i></i><time datetime="2026-12-17">12 月 17 日更新 · 气味与注意</time></div>
-<h1 id="pagetitle">HCI 研究周报</h1>
-<p class="dek"><b>本周问题</b>　闻到气味后想起往事，算走神吗？</p>
-<dl class="stats">
-<div><dt>近期论文</dt><dd>1,088</dd></div>
-<div><dt>合并候选</dt><dd>80</dd></div>
-<div><dt>本周精选</dt><dd>8</dd></div>
-<div><dt>值得留意</dt><dd>4</dd></div>
-</dl>
-</div>
-</section>
-<section id="selection" class="wrap section" aria-labelledby="selected-title">
-<div class="sectionrow">
-<h2 id="selected-title">常规精选 <span class="count" id="paper-count">6</span></h2>
-<div class="filters">
-<label class="selectbox"><select id="journal" aria-label="按期刊筛选精选论文"><option value="all">全部期刊</option><option>PNAS</option><option>Nature</option></select><svg><use href="#i-chevron"/></svg></label>
-<label class="selectbox sort"><svg class="sorti"><use href="#i-sort"/></svg><select id="sort" aria-label="论文排序"><option value="score">评分优先</option><option value="date">最新发表</option><option value="fit">契合优先</option></select><svg><use href="#i-chevron"/></svg></label>
-<div class="viewmode" role="group" aria-label="切换视图">
-<button aria-label="卡片视图" aria-pressed="true" data-mode="grid" title="卡片视图"><svg><use href="#i-grid"/></svg></button>
-<button aria-label="列表视图" aria-pressed="false" data-mode="list" title="列表视图"><svg><use href="#i-list"/></svg></button>
-</div>
-</div>
-</div>
-<div class="grid" id="papers"></div>
-<noscript>请启用 JavaScript 查看论文详情，或使用页首的下载周报链接。</noscript>
-<div class="insight">
-<div><h3>本周实验建议</h3><a class="editionlink" href="./archive-60d.html">同周 60 天版 →</a></div>
-<div><p>单凭回忆出现还无法判断。把回忆内容、任务相关性和思绪是否自由流动分开问，再对照行为表现。</p><p>先把三项体验分开记录，再用快慢节拍和不同释香间隔检验结果是否稳定。这个组合是本期实验构想，入选论文没有直接验证它。</p></div></div>
-</section>
-<section class="section wrap" aria-labelledby="extra-title" id="extra">
-<h2 id="extra-title">意外发现 <span class="count">2</span></h2>
-<p class="smallnote">以下两篇计入本周精选。单独评估新颖性和可转化性，满分 10 分。问题由本刊提出，尚待验证。</p>
-<div id="extras"></div></section>
-<section id="watch" class="section wrap" aria-labelledby="watch-title">
-<h2 id="watch-title">值得留意 <span class="count">4</span></h2><div id="watchlist"></div>
-</section>
-<section id="method" class="section wrap" aria-labelledby="method-title">
-<h2 id="method-title">筛选方法</h2>
-<div class="methodcols">
-<div><h3>近期研究</h3><p>近期扫描覆盖 2026 年 10 月 18 日至 12 月 16 日的 60 个完整自然日。四刊按 ISSN 查询 Crossref，以 PubMed 补核在线日期和摘要。合计 1,088 篇原创研究，沿用已读 1,069 篇，新增 19 篇逐条审阅，无摘要补齐。31 条 Cell 记录缺可核的在线日期，3 条 Science DOI 未解析，均未计入。</p>
-<div class="chart" aria-hidden="true"><i style="flex-grow:681"></i><i style="flex-grow:215"></i><i style="flex-grow:130"></i><i style="flex-grow:62"></i></div>
-<ul class="key"><li>PNAS <b>681</b></li><li>Nature <b>215</b></li><li>Science <b>130</b></li><li>Cell <b>62</b></li></ul>
-<h3>历年与补检</h3><p>历年检索分四组查走神与自发思维、嗅觉与记忆、非自主回忆、思维探针和注意失误。共命中 41 次，去重后 32 条，剔除 5 条来信或评论及 1 篇已推荐论文，余 26 篇参与筛选。尚无方向有满 6 周未检索的记录，冷门补检本次未触发。</p></div><div><h3>筛选与评分</h3><p>排除历次已展示的 22 个 DOI 后，近期留存候选 66 篇、新增 3 篇、历年候选 11 篇，合并去重后 80 篇。精选 8 篇，含历史深挖 3 篇、近期常规 3 篇、意外发现 2 篇。另列 4 篇值得留意。</p><p>仅据标题与摘要判断，入选及留意论文均有摘要，DOI 已核验。研究草图为待验证的 HCI 设想。资源和相关工作仅作延伸阅读，设备是否可用仍需按实验参数实测。</p><p>常规精选的三项评分各 1–5 分，合计 15 分。</p><dl class="rubric"><dt>新颖性</dt><dd>对当前研究能带来多少新启发？</dd>
-<dt>可转化性</dt><dd>博士生能否在 6–12 个月内开展研究或制作原型？</dd>
-<dt>契合度</dt><dd>与注意、记忆、生理信号、具身交互或创造力等主题有多相关？</dd></dl></div>
-</div>
-</section>
-</main>
-<footer><div class="wrap"><a class="brand" href="#overview"><img src="./mark.svg" alt="" width="30" height="30">HCI Weekly</a><a class="editionlink" href="./archive-7d.html">同周 7 天版 <b aria-hidden="true">→</b></a></div></footer>
-<dialog id="detail" aria-labelledby="dialog-title"><div class="dialogtop"><span id="dialog-kind"></span><button aria-label="关闭" autofocus id="close"><svg><use href="#i-close"/></svg></button></div><div id="dialog-body"></div></dialog>
-<div role="status" class="toast" id="toast"></div>
+<body id="top" class="issue">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast"><div class="wrap">
+<a class="brand" href="./" aria-label="HCI Weekly 首页"><img src="mark.svg" alt="" width="35" height="35">HCI Weekly</a>
+<nav aria-label="本期目录"><a href="#dives" aria-label="专题深挖，3 篇">专题深挖<small>3</small></a><a href="#recent" aria-label="近期研究，3 篇">近期研究<small>3</small></a><a href="#surprises" aria-label="意外发现，2 篇">意外发现<small>2</small></a><a href="#watch" aria-label="值得留意，4 篇">值得留意<small>4</small></a></nav>
+<div class="tools"><a class="lib" href="library.html"><svg aria-hidden="true" class="icon search" viewBox="0 0 24 24"><path d="M16.5 16.5 21 21M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>文献库</a>
+    <a class="saved" href="library.html?saved=1" aria-label="我的收藏"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg><span>收藏</span><b id="count" hidden></b></a><button data-share="" title="复制本期固定链接" aria-label="复制本期链接"><svg aria-hidden="true" class="icon share" viewBox="0 0 24 24"><path d="M12 15V3m-4.5 4.5L12 3l4.5 4.5M6 10H5a1.5 1.5 0 0 0-1.5 1.5v8A1.5 1.5 0 0 0 5 21h14a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 19 10h-1"/></svg></button></div>
+</div></header>
+<main id="main" class="wrap"><section id="overview" class="hero">
+    <div class="lead">
+    <div class="kicker"><a href="#archive">2026-W51<svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a><b>气味与注意</b>
+    <time datetime="2026-12-17">12 月 17 日更新</time></div>
+    <h1>闻到气味后想起往事，<em>算走神吗？<img src="citrus-small.svg" alt="" width="136" height="60"></em></h1>
+    <p class="answer"><b>本刊判断</b>不一定。回忆也可能与当前任务有关。</p>
+    <a class="jump" href="#dive-probe">查看判断依据 <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div><img class="figure" width="530" height="330" src="citrus.svg" alt="气味实验的三个问题涉及具体回忆、任务相关性和思绪流动。"></section><section class="block" id="dives">
+        <div class="section-head"><h2>专题深挖</h2><span>实验建议</span><button data-expand aria-pressed="false">展开全部 <svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button></div>
+        <div class="items"><article class="paper" id="dive-probe">
+    <details><summary>
+    <span class="num">01</span><img class="thumb" width="800" height="380" src="probe.svg" alt="">
+    <span class="intro">
+    <span class="meta"><b>拆分提问</b><span>PNAS · 2021</span><span>走神与任务脱离</span></span>
+    <strong>把「想起往事」和「偏离任务」分开问</strong>
+    <span class="paper-title" lang="en">Distinct electrophysiological signatures of task-unrelated and dynamic thoughts</span>
+    </span><span class="score"><b>15</b><span> / 15</span></span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+    </summary><div class="body">
+    <h3 lang="en">Distinct electrophysiological signatures of task-unrelated and dynamic thoughts</h3>
+    <div class="refs"><span>PNAS · 2021-01-18</span><a href="https://doi.org/10.1073/pnas.2011796118" target="_blank" rel="noopener noreferrer">10.1073/pnas.2011796118<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/33468671/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="points">新颖性 5/5　可转化性 5/5　契合度 5/5</div>
+    <h4>原文发现 · 据摘要</h4><p>注意任务中，思绪与任务相关时，顶叶 P3 更大。思绪自由流动时，额区 α 功率更高。研究未测试气味或自传体回忆。</p>
+    <dl><div><dt>实验部件</dt><dd>注意任务中穿插思维探针，分别询问任务相关性、自由流动及两类思维约束。记录 P3、α 功率及其变异。</dd></div><div><dt>证据强度</dt><dd>人类 EEG 研究。具体刺激、样本量、效应量与重复验证情况，摘要未提供。</dd></div></dl>
+    <section class="proposal"><h4>实验构想 <small>待验证</small></h4>
+    <p>随机探针依次问是否想起具体往事、当时所想与任务有多相关、思绪有多自由。若想起往事，再问是否主动搜索了记忆。</p><p class="rq" lang="en">Do personal odours elicit involuntary memories even when thoughts stay on task?</p>
+    <dl><div><dt>研究草图</dt><dd>在持续注意任务中随机交替呈现与个人经历有关的气味、同样熟悉但无特定联想的气味和洁净空气，比较各条件下自发回忆与任务脱离的联合分布，并记录漏答率。</dd></div><div><dt>所需设备</dt><dd>VR 气味装置配合按键即可试做行为版，须先核对触发时间和残留气味。复现脑电结果需另配 EEG。</dd></div></dl>
+    <button data-copy><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制研究问题与草图</button></section>
+    <h4>开放资源</h4><p><a href="https://doi.org/10.6084/m9.figshare.c.5253255.v1" target="_blank" rel="noopener noreferrer">EEG 数据集<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>　<a href="https://doi.org/10.6084/m9.figshare.13501689.v1" target="_blank" rel="noopener noreferrer">分析脚本<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>　<a href="https://crcns.org/data-sets/methods/eeg-1/about-eeg-1/" target="_blank" rel="noopener noreferrer">数据使用说明<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a>　独立的刺激材料未核实。</p><h4>延伸阅读</h4><p><a href="https://doi.org/10.1073/pnas.1221764110" target="_blank" rel="noopener noreferrer">Interpolated memory tests reduce mind wandering and improve learning of online lectures<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a> · PNAS 2013<br>四刊内相近的交互研究。两项在线讲座实验中，穿插记忆测验有助于减少无关思绪。实验中要区分主动测验与询问当下体验。</p><p><a href="https://doi.org/10.1073/pnas.1611743113" target="_blank" rel="noopener noreferrer">Spontaneous default network activity reflects behavioral variability independent of mind-wandering<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a> · PNAS 2016<br>解释边界。持续表现任务中，强烈的自报走神也可与稳定行为并存。仅凭按键节奏平稳，难以排除注意脱离。</p><div class="related"><span>在文献库查找</span><a href="library.html?q=%E8%B5%B0%E7%A5%9E%E4%B8%8E%E8%87%AA%E5%8F%91%E6%80%9D%E7%BB%B4">走神与自发思维</a><a href="library.html?q=EEG">EEG</a><a href="library.html?q=%E6%80%9D%E7%BB%B4%E6%8E%A2%E9%92%88">思维探针</a></div>
+    </div></details><div class="actions"><button data-save="10.1073/pnas.2011796118" aria-label="收藏《走神与思绪流动》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="dive-probe" aria-label="复制《走神与思绪流动》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="paper" id="dive-tempo">
+    <details><summary>
+    <span class="num">02</span><img class="thumb" width="800" height="380" src="tempo.svg" alt="">
+    <span class="intro">
+    <span class="meta"><b>比较节拍</b><span>PNAS · 2025</span><span>自发思维</span></span>
+    <strong>换个节拍，再看敲击误差和哪种自评有关</strong>
+    <span class="paper-title" lang="en">Distinct timescales dissociate spontaneous thought dimensions</span>
+    </span><span class="score"><b>14</b><span> / 15</span></span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+    </summary><div class="body">
+    <h3 lang="en">Distinct timescales dissociate spontaneous thought dimensions</h3>
+    <div class="refs"><span>PNAS · 2025-09-17</span><a href="https://doi.org/10.1073/pnas.2427088122" target="_blank" rel="noopener noreferrer">10.1073/pnas.2427088122<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/40961141/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="points">新颖性 4/5　可转化性 5/5　契合度 5/5</div>
+    <h4>原文发现 · 据摘要</h4><p>快节拍敲指时，敲击表现和脑电地形相似性与任务相关性有关。慢节拍下，两项指标与思绪朝向内在还是外界有关。</p>
+    <dl><div><dt>实验部件</dt><dd>快慢敲指任务、思维探针、敲击精度误差和 EEG 地形相似性。具体节拍参数，摘要未提供。</dd></div><div><dt>证据强度</dt><dd>两组独立人类数据，分别为 84 人和 35 人。效应量及外部重复验证情况，摘要未提供。</dd></div></dl>
+    <section class="proposal"><h4>实验构想 <small>待验证</small></h4>
+    <p>分别问「与任务有关吗」和「注意指向内心还是外界」。把节拍作为实验条件，避免把朝向内心直接记为走神。</p><p class="rq" lang="en">Does tapping tempo change which thought ratings track timing error after an odour cue?</p>
+    <dl><div><dt>研究草图</dt><dd>平衡快慢敲击区块的顺序，交替给出气味和洁净空气，比较两种节拍下敲击误差与两项自评的关联。</dd></div><div><dt>所需设备</dt><dd>按键、耳机与 VR 气味装置可做行为版，先校准音频与释香时延。</dd></div></dl>
+    <button data-copy><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制研究问题与草图</button></section>
+    <div class="related"><span>在文献库查找</span><a href="library.html?q=%E8%B5%B0%E7%A5%9E%E4%B8%8E%E8%87%AA%E5%8F%91%E6%80%9D%E7%BB%B4">走神与自发思维</a><a href="library.html?q=%E8%8A%82%E5%BE%8B%E4%B8%8E%E6%97%B6%E9%97%B4">节律与时间</a><a href="library.html?q=EEG">EEG</a><a href="library.html?q=%E6%80%9D%E7%BB%B4%E6%8E%A2%E9%92%88">思维探针</a></div>
+    </div></details><div class="actions"><button data-save="10.1073/pnas.2427088122" aria-label="收藏《快慢节拍里的注意》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="dive-tempo" aria-label="复制《快慢节拍里的注意》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="paper" id="dive-odor">
+    <details><summary>
+    <span class="num">03</span><img class="thumb" width="800" height="380" src="odor.svg" alt="">
+    <span class="intro">
+    <span class="meta"><b>控制重复次数</b><span>Nature · 2024</span><span>嗅觉适应</span></span>
+    <strong>平衡闻香次数，每次都问气味有多强</strong>
+    <span class="paper-title" lang="en">Single-neuron representations of odours in the human brain</span>
+    </span><span class="score"><b>14</b><span> / 15</span></span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+    </summary><div class="body">
+    <h3 lang="en">Single-neuron representations of odours in the human brain</h3>
+    <div class="refs"><span>Nature · 2024-10-09</span><a href="https://doi.org/10.1038/s41586-024-08016-5" target="_blank" rel="noopener noreferrer">10.1038/s41586-024-08016-5<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/39385026/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="points">新颖性 4/5　可转化性 5/5　契合度 5/5</div>
+    <h4>原文发现 · 据摘要</h4><p>清醒参与者评定和辨认气味时，重复呈现同种气味后，相关神经元的放电反应减弱。摘要没有检验自传体回忆。</p>
+    <dl><div><dt>实验部件</dt><dd>气味评分与辨认任务、重复呈现、主观效价、辨认表现和单神经元放电。具体气味清单，摘要未提供。</dd></div><div><dt>证据强度</dt><dd>人类单神经元记录。样本量、效应量与重复验证情况，摘要未提供。</dd></div></dl>
+    <section class="proposal"><h4>实验构想 <small>待验证</small></h4>
+    <p>随机平衡气味顺序与重复次数，单独记录主观强度。后半程回忆减少时，先检查感知强度是否也在变化。</p><p class="rq" lang="en">Does spacing repeated odours change recall frequency and perceived intensity in VR?</p>
+    <dl><div><dt>研究草图</dt><dd>用 VR 释香装置比较相同次数的短间隔与长间隔呈现，逐次记录气味强度、自发回忆率及漏答率。</dd></div><div><dt>所需设备</dt><dd>现有装置可做行为预试，需先测清除时间和残留。行为结果不能直接说明单神经元变化。</dd></div></dl>
+    <button data-copy><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制研究问题与草图</button></section>
+    <div class="related"><span>在文献库查找</span><a href="library.html?q=%E5%97%85%E8%A7%89">嗅觉</a><a href="library.html?q=%E5%8D%95%E7%A5%9E%E7%BB%8F%E5%85%83%E8%AE%B0%E5%BD%95">单神经元记录</a></div>
+    </div></details><div class="actions"><button data-save="10.1038/s41586-024-08016-5" aria-label="收藏《重复闻香的反应变化》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="dive-odor" aria-label="复制《重复闻香的反应变化》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article></div><div class="protocol">
+    <div><h3>思维探针怎么问？</h3><p>本刊草案 · 待验证</p>
+    <button data-protocol><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制提问</button></div>
+    <div><ol><li>刚才，你有没有想起一件自己经历过的具体事情？</li><li>刚才想的内容和手头的任务有多相关？</li><li>刚才，你的思绪在多大程度上自由流动？</li></ol><p>如果想起了具体的事，再追问「你是有意去回想这件事的吗？」</p>
+    <details><summary>如何安排实验 <svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <p>分别问有没有想起具体往事、所想与任务有多相关、思绪是否自由流动，再对照行为表现。用快慢节拍和不同释香间隔检验结果是否稳定。这是本期的实验构想，入选论文没有直接验证它。</p></details></div></div></section><section class="block" id="recent">
+        <div class="section-head"><h2>近期研究</h2><span>实验建议 · 近 60 天</span><button data-expand aria-pressed="false">展开全部 <svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button></div>
+        <div class="items"><article class="paper" id="pick-explore">
+    <details><summary>
+    <span class="num">04</span><img class="thumb" width="800" height="380" src="explore.svg" alt="">
+    <span class="intro">
+    <span class="meta"><b>范式</b><span>PNAS · 2026</span><span>运动能动感</span></span>
+    <strong>分别记录首次探索和再次找到目标的表现</strong>
+    <span class="paper-title" lang="en">Intrinsically motivated humans and agents in open-world exploration</span>
+    </span><span class="score"><b>12</b><span> / 15</span></span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+    </summary><div class="body">
+    <h3 lang="en">Intrinsically motivated humans and agents in open-world exploration</h3>
+    <div class="refs"><span>PNAS · 2026-11-04</span><a href="https://doi.org/10.1073/pnas.2612366123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2612366123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/42981032/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="points">新颖性 4/5　可转化性 5/5　契合度 3/5</div>
+    <h4>原文发现 · 据摘要</h4><p>在开放式游戏 Crafter 中，人和智能体的探索熵早期快速上升，随后趋稳。衡量行动能影响多少后续状态的指标仍持续上升。</p>
+    <dl><div><dt>实验部件</dt><dd>开放世界自由探索，记录探索进度、熵、信息增益和行动对可达状态的影响。</dd></div><div><dt>证据强度</dt><dd>成人、8–12 岁儿童及智能体。样本量、效应量与重复验证情况，摘要未提供。计算指标不能代替主观控制感。</dd></div></dl>
+    <section class="proposal"><h4>实验构想 <small>待验证</small></h4>
+    <p>分别报告首次发现新区域和后来能否稳定返回目标，再用主观评分检验操控体验。</p><p class="rq" lang="en">Do reliable scent cues help people discover new routes or revisit familiar ones in VR?</p>
+    <dl><div><dt>研究草图</dt><dd>比较位置固定与位置打乱的气味路标，测量早期新区域覆盖率、后期返回目标的成功率以及主观控制感。</dd></div><div><dt>所需设备</dt><dd>VR 场景与气味装置可做，需加入位置触发、轨迹记录和残留检查。</dd></div></dl>
+    <button data-copy><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制研究问题与草图</button></section>
+    <div class="related"><span>在文献库查找</span><a href="library.html?q=%E6%8E%A2%E7%B4%A2%E4%B8%8E%E8%83%BD%E5%8A%A8%E6%84%9F">探索与能动感</a><a href="library.html?q=%E8%AE%A1%E7%AE%97%E5%BB%BA%E6%A8%A1">计算建模</a></div>
+    </div></details><div class="actions"><button data-save="10.1073/pnas.2612366123" aria-label="收藏《探索的两个阶段》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="pick-explore" aria-label="复制《探索的两个阶段》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="paper" id="pick-capacity">
+    <details><summary>
+    <span class="num">05</span><img class="thumb" width="800" height="380" src="capacity.svg" alt="">
+    <span class="intro">
+    <span class="meta"><b>校准</b><span>PNAS · 2026</span><span>脑电 EEG</span></span>
+    <strong>先估计每个人能记住多少，再设定界面负荷</strong>
+    <span class="paper-title" lang="en">Unique neurochemical and electrophysiological correlates of visual working memory</span>
+    </span><span class="score"><b>12</b><span> / 15</span></span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+    </summary><div class="body">
+    <h3 lang="en">Unique neurochemical and electrophysiological correlates of visual working memory</h3>
+    <div class="refs"><span>PNAS · 2026-12-02</span><a href="https://doi.org/10.1073/pnas.2622485123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2622485123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/43123618/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="points">新颖性 4/5　可转化性 4/5　契合度 4/5</div>
+    <h4>原文发现 · 据摘要</h4><p>接近记忆容量时，右侧顶内沟的 GABA+ 浓度能解释仅靠 EEG 负慢波未能解释的部分工作记忆表现差异。</p>
+    <dl><div><dt>实验部件</dt><dd>多项视觉工作记忆任务，比较临近容量时的行为、EEG 负慢波与 7 T 磁共振波谱指标。具体刺激，摘要未提供。</dd></div><div><dt>证据强度</dt><dd>预注册研究，84 名健康年轻人，包含多个任务。效应量和独立重复验证情况，摘要未提供。</dd></div></dl>
+    <section class="proposal"><h4>实验构想 <small>待验证</small></h4>
+    <p>用短测估计容量，对比按个人容量调节与固定数量的界面提示。论文没有验证这种界面策略。</p><p class="rq" lang="en">Does personalising the number of visible cues reduce recall errors in a VR task?</p>
+    <dl><div><dt>研究草图</dt><dd>用短时记忆任务校准容量，在 VR 中交替显示固定数量与个性化数量的导航提示，测回忆错误率和完成时间。</dd></div><div><dt>所需设备</dt><dd>使用头显、控制器即可做行为预试。该设计不估计神经化学指标。</dd></div></dl>
+    <button data-copy><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制研究问题与草图</button></section>
+    <div class="related"><span>在文献库查找</span><a href="library.html?q=%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BF%86">工作记忆</a><a href="library.html?q=EEG">EEG</a><a href="library.html?q=%E7%A3%81%E5%85%B1%E6%8C%AF%E6%B3%A2%E8%B0%B1">磁共振波谱</a></div>
+    </div></details><div class="actions"><button data-save="10.1073/pnas.2622485123" aria-label="收藏《工作记忆的个体差异》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="pick-capacity" aria-label="复制《工作记忆的个体差异》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="paper" id="pick-sleep">
+    <details><summary>
+    <span class="num">06</span><img class="thumb" width="800" height="380" src="sleep.svg" alt="">
+    <span class="intro">
+    <span class="meta"><b>呈现</b><span>PNAS · 2026</span><span>睡眠与梦境</span></span>
+    <strong>在总睡眠时长相同的日历里，测试读者能否发现不规律</strong>
+    <span class="paper-title" lang="en">Device-measured sleep duration, regularity, and efficiency and cardiometabolic health: Findings from the ProPASS consortium</span>
+    </span><span class="score"><b>11</b><span> / 15</span></span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+    </summary><div class="body">
+    <h3 lang="en">Device-measured sleep duration, regularity, and efficiency and cardiometabolic health: Findings from the ProPASS consortium</h3>
+    <div class="refs"><span>PNAS · 2026-12-15</span><a href="https://doi.org/10.1073/pnas.2535644123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2535644123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/43191616/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    <div class="points">新颖性 3/5　可转化性 5/5　契合度 3/5</div>
+    <h4>原文发现 · 据摘要</h4><p>在这项横断面分析中，睡眠较不规律、效率较低均与较高的心代谢风险评分相关。研究没有评估睡眠应用。</p>
+    <dl><div><dt>实验部件</dt><dd>大腿加速度计估计时长、规律性和效率，回归分析使用综合风险标准分。实验刺激不适用。</dd></div><div><dt>证据强度</dt><dd>5 国 6 队列共 14,085 人。睡眠不规律 β = 0.14（95% CI 0.11–0.18），低效率 β = 0.10（0.07–0.13）。独立重复验证情况，摘要未提供。</dd></div></dl>
+    <section class="proposal"><h4>实验构想 <small>待验证</small></h4>
+    <p>制作总时长匹配、入睡时间波动不同的模拟周历，考察用户能否看出作息差异。只评估信息理解。</p><p class="rq" lang="en">Can readers recognise irregular sleep schedules more accurately with a regularity overlay?</p>
+    <dl><div><dt>研究草图</dt><dd>同一组模拟睡眠日历分别显示原始时段或额外标出规律性，比较识别不规律作息的正确率、耗时与信心。</dd></div><div><dt>所需设备</dt><dd>普通浏览器即可完成，使用模拟数据，无需采集个人健康记录。</dd></div></dl>
+    <button data-copy><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM14 6V3H3v11h3"/></svg>复制研究问题与草图</button></section>
+    <div class="related"><span>在文献库查找</span><a href="library.html?q=%E7%9D%A1%E7%9C%A0">睡眠</a><a href="library.html?q=%E5%8F%AF%E7%A9%BF%E6%88%B4%E6%B5%8B%E9%87%8F">可穿戴测量</a><a href="library.html?q=%E5%A4%A7%E6%A0%B7%E6%9C%AC%E9%98%9F%E5%88%97">大样本队列</a></div>
+    </div></details><div class="actions"><button data-save="10.1073/pnas.2535644123" aria-label="收藏《睡眠时长之外》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="pick-sleep" aria-label="复制《睡眠时长之外》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article></div></section><section class="block" id="surprises">
+        <div class="section-head"><h2>意外发现</h2><span>可检验的新问题 · 不计契合度</span></div>
+        <div class="items"><article class="surprise" id="extra-10-1073-pnas-2605876123">
+        <div class="meta">PNAS · 2026<span class="score"><b>10</b><span> / 10</span></span></div>
+        <h3>在气流相同、全程无味的假启动试次里，参与者能否仅凭阀门声猜中释香通道？</h3>
+        <details><summary>论文与评分 <svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <h3 lang="en">Intuitive knowledge of object acoustics enables perceptual separation of physical variables from impact sounds</h3>
+    <div class="refs"><span>PNAS · 2026-11-06</span><a href="https://doi.org/10.1073/pnas.2605876123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2605876123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/42993574/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div><div class="points">新颖性 5/5　可转化性 5/5</div></details><div class="actions"><button data-save="10.1073/pnas.2605876123" aria-label="收藏《撞击声里的物理直觉》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="extra-10-1073-pnas-2605876123" aria-label="复制《撞击声里的物理直觉》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="surprise" id="extra-10-1073-pnas-2625506123">
+        <div class="meta">PNAS · 2026<span class="score"><b>8</b><span> / 10</span></span></div>
+        <h3>在误报率相同的条件下，按键间隔中反复出现的模式，能否比平均反应时更早预警下一次漏答？</h3>
+        <details><summary>论文与评分 <svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <h3 lang="en">Extreme event precursor detection in dynamical systems using a recurrence-based deep learning framework</h3>
+    <div class="refs"><span>PNAS · 2026-12-15</span><a href="https://doi.org/10.1073/pnas.2625506123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2625506123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://pubmed.ncbi.nlm.nih.gov/43191622/" target="_blank" rel="noopener noreferrer">PubMed 摘要<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div><div class="points">新颖性 5/5　可转化性 3/5</div></details><div class="actions"><button data-save="10.1073/pnas.2625506123" aria-label="收藏《极端事件的前兆》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="extra-10-1073-pnas-2625506123" aria-label="复制《极端事件的前兆》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article></div></section><section class="block" id="watch">
+        <div class="section-head"><h2>值得留意</h2><span></span></div>
+        <div class="items"><article class="watch-item" id="watch-10-1073-pnas-2625301123">
+        <div><h3 lang="en">Real-time embodied inference in social interaction supports early word learning</h3>
+        <div class="refs"><span>PNAS · 2026</span><a href="https://doi.org/10.1073/pnas.2625301123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2625301123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></div>
+        <p>比较先指向再命名和同时提示的差异</p><div class="actions"><button data-save="10.1073/pnas.2625301123" aria-label="收藏《先指再说的词汇学习》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="watch-10-1073-pnas-2625301123" aria-label="复制《先指再说的词汇学习》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="watch-item" id="watch-10-1073-pnas-2534136123">
+        <div><h3 lang="en">A causal account of the neural origins of mental fatigue</h3>
+        <div class="refs"><span>PNAS · 2026</span><a href="https://doi.org/10.1073/pnas.2534136123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2534136123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></div>
+        <p>任务结束后再测一次继续投入的意愿</p><div class="actions"><button data-save="10.1073/pnas.2534136123" aria-label="收藏《脑力疲劳从何而来》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="watch-10-1073-pnas-2534136123" aria-label="复制《脑力疲劳从何而来》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="watch-item" id="watch-10-1038-s41586-026-11175-2">
+        <div><h3 lang="en">Functional architecture of the human insula</h3>
+        <div class="refs"><span>Nature · 2026</span><a href="https://doi.org/10.1038/s41586-026-11175-2" target="_blank" rel="noopener noreferrer">10.1038/s41586-026-11175-2<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></div>
+        <p>分开询问身体感觉、焦虑和注意切换</p><div class="actions"><button data-save="10.1038/s41586-026-11175-2" aria-label="收藏《岛叶的四个分区》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="watch-10-1038-s41586-026-11175-2" aria-label="复制《岛叶的四个分区》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article><article class="watch-item" id="watch-10-1073-pnas-2627183123">
+        <div><h3 lang="en">Group-based reputation dynamics generate tipping points and hysteresis in multiplayer indirect reciprocity</h3>
+        <div class="refs"><span>PNAS · 2026</span><a href="https://doi.org/10.1073/pnas.2627183123" target="_blank" rel="noopener noreferrer">10.1073/pnas.2627183123<svg aria-hidden="true" class="icon out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div></div>
+        <p>追问错误差评撤销后合作何时恢复</p><div class="actions"><button data-save="10.1073/pnas.2627183123" aria-label="收藏《群体声誉的临界点》" title="收藏" aria-pressed="false"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M6 3.5h12a1 1 0 0 1 1 1v16.8l-7-4.6-7 4.6V4.5a1 1 0 0 1 1-1Z"/></svg></button><button data-share="watch-10-1073-pnas-2627183123" aria-label="复制《群体声誉的临界点》的链接" title="复制单篇链接"><svg aria-hidden="true" class="icon link" viewBox="0 0 24 24"><path d="M10 13l4-4M8 9l-3 3a5 5 0 1 0 7 7l3-3M9 8l3-3a5 5 0 0 1 7 7l-3 3"/></svg></button></div></article></div></section><section id="method" class="lower">
+    <details><summary><h2>检索与评分方法</h2><span>候选 80 篇 · 精选 8 篇</span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+    <div class="body"><h3>近 60 天 · 1,088 篇</h3>
+    <p>2026 年 10 月 18 日至 12 月 16 日（60 个完整自然日）<br>PNAS 681　Nature 215　Science 130　Cell 62</p><p>四刊按 ISSN 查询 Crossref，以 PubMed 补核在线日期和摘要。沿用已读 1,069 篇，新增 19 篇逐条审阅，无摘要补齐。31 条 Cell 记录缺可核的在线日期，3 条 Science DOI 未解析，均未计入。</p>
+    <h3>历年检索 · 另筛 26 篇</h3><p>历年分四组检索走神与自发思维、嗅觉与记忆、非自主回忆、思维探针和注意失误。命中 41 次，去重后 32 条，剔除 5 条来信或评论及 1 篇已推荐论文，余 26 篇参与筛选。尚无方向满 6 周未检索，冷门补检本次未触发。</p>
+    <h3>合并与评分</h3>
+    <p>排除已展示的 22 个 DOI 后，近期留存 66 篇、新增 3 篇，历年候选 11 篇。合并去重后共 80 篇。另列 4 篇值得留意的论文。</p>
+    <dl><div><dt>新颖性</dt><dd>对当前研究能带来多少新启发？</dd></div><div><dt>可转化性</dt><dd>博士生能否在 6–12 个月内开展研究或制作原型？</dd></div><div><dt>契合度</dt><dd>与注意、记忆、生理信号、具身交互或创造力等主题有多相关？</dd></div></dl><p>仅据标题与摘要判断。入选及留意论文均有摘要，DOI 已核验。问题深挖与近期研究各按三项评分，意外发现仅评新颖性与可转化性。研究草图为待验证的 HCI 设想，设备能否使用仍需实测。资源和相关工作仅作延伸阅读。</p></div></details>
+    <a class="download" href="2026-W51.md" download><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-4"/></svg>下载本期 Markdown</a>
+    </section><section class="lower" id="archive"><h2>各期周报</h2><a href="2026-W51.html"><span>2026-W51</span>本期 · 闻到气味后想起往事，算走神吗？<svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="./archive-60d.html"><span>10.16 – 12.14</span>2026-W51 试行版 · 近 60 天<svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="./archive-7d.html"><span>12.08 – 12.14</span>2026-W51 试行版 · 近 7 天<svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section></main>
+<footer><div class="wrap"><a class="brand" href="./" aria-label="HCI Weekly 首页"><img src="mark.svg" alt="" width="35" height="35">HCI Weekly</a><a href="library.html">全部文献</a><a href="#archive">往期</a><a href="#top">回到顶部 ↑</a></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
 </body></html>
